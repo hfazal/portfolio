@@ -99,6 +99,8 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.05;text
 .art::after{content:"";position:absolute;width:30%;aspect-ratio:1;border-radius:50%;right:30%;bottom:-22%;border:2px solid color-mix(in srgb,var(--c) 35%,transparent);z-index:-1}
 .art .ini{position:absolute;left:22px;bottom:14px;font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,5vw,3.4rem);letter-spacing:-.05em;color:var(--c);line-height:1}
 .art img{position:absolute;left:22px;bottom:16%;height:68%;aspect-ratio:1;width:auto;object-fit:cover;border-radius:16px;background:#fff;box-shadow:0 1px 2px rgb(0 0 0/.08),0 8px 24px -8px color-mix(in srgb,var(--c) 45%,transparent);z-index:1}
+.art .mark{position:absolute;right:7%;top:60%;transform:translateY(-50%);height:66%;aspect-ratio:1;background:color-mix(in srgb,var(--c) 70%,var(--ink));opacity:.2;-webkit-mask:url(../images/brand/thp-mark.png) center/contain no-repeat;mask:url(../images/brand/thp-mark.png) center/contain no-repeat;z-index:0;pointer-events:none}
+.card[data-era=gov] .art .mark{-webkit-mask-image:url(../images/brand/on-mark.png);mask-image:url(../images/brand/on-mark.png)}
 .art .yr{position:absolute;right:14px;top:14px;z-index:2;font-size:.78rem;font-weight:700;color:var(--ink2);background:var(--bg);padding:5px 10px;border-radius:999px;white-space:nowrap}
 .card[data-era=gov] .art .ini{color:color-mix(in srgb,var(--gov) 80%,var(--ink))}
 .body{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
