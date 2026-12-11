@@ -144,6 +144,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.05;text
 .p-meta li{font-weight:600;font-size:.9rem;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.2)}
 .p-hero[data-era=gov] .p-meta li{background:rgba(255,255,255,.4)}
 .p-sum{font-size:clamp(1.1rem,1.8vw,1.35rem);max-width:52ch;margin:22px 0 0;opacity:.95}
+.media video,.media img{width:100%;height:auto}
 .media{margin:-36px 0 0;position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--bg2);box-shadow:0 24px 60px -30px rgba(12,15,26,.45)}
 .p-body{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);padding:clamp(36px,5vw,56px) 0 32px}
 .prose p{font-size:1.12rem;color:var(--ink2);margin:0 0 18px;max-width:64ch}
