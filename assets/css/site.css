@@ -127,11 +127,11 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.05;text
 .what span{color:var(--ink2)}
 
 /* contact band */
-.band{margin-top:clamp(56px,8vw,104px);background:var(--ink);color:var(--bg);padding:clamp(40px,6vw,72px) 0}
+.band{--bd:light-dark(#0c0f1a,#161c33);--bl:#f2f4fa;margin-top:clamp(56px,8vw,104px);background:var(--bd);color:var(--bl);padding:clamp(40px,6vw,72px) 0;border-block:1px solid light-dark(transparent,#242a3d)}
 .band .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .band h2{font-size:clamp(1.8rem,4vw,3rem);font-weight:800;max-width:18ch}
-.band .btn{border-color:var(--bg);color:var(--bg)}
-.band .btn.primary{background:var(--bg);color:var(--ink)}
+.band .btn{border-color:var(--bl);color:var(--bl)}
+.band .btn.primary{background:var(--bl);color:#0c0f1a}
 .band .btn.primary:hover{background:var(--people);border-color:var(--people);color:#fff}
 
 /* project page */
@@ -183,3 +183,4 @@ footer a{color:var(--ink2)}
 .new.vid{color:var(--ink2);background:var(--bg2)}
 .body>.new{display:inline-block}
 .p-hero .wrap{z-index:1}
+@supports not (color:light-dark(#000,#fff)){.band{--bd:#0c0f1a;border-block:0}}
