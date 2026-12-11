@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momentum: Husain Fazal</title>
+<meta name="description" content="A cloud application for tracking patients through WSIB programs.">
+<meta property="og:title" content="Momentum: Husain Fazal">
+<meta property="og:description" content="A cloud application for tracking patients through WSIB programs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">HF</span>Husain Fazal</a>
+  <nav aria-label="Main"><ul class="nav">
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../index.html#experience">Experience</a></li>
+    <li><a href="../assets/resume/HusainFazalResume.pdf">Resume</a></li>
+    <li><a class="cta" href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" data-era="thp">
+<section class="p-hero" data-era="thp">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work">&larr; All work</a>
+    <h1>Momentum</h1>
+    <ul class="p-meta"><li>Trillium Health Partners</li></ul>
+    <p class="p-sum">A cloud application for tracking patients through WSIB programs.</p>
+  </div>
+</section>
+<div class="wrap">
+<figure class="media"><video controls muted playsinline preload="metadata" aria-label="Demo of Momentum"><source src="../assets/images/projects/largeimage/23.mp4" type="video/mp4"></video></figure>
+<div class="p-body"><div class="prose"><p>Momentum handles WSIB requests, stores clinical documents securely, generates invoices and shows live dashboards and KPIs. It is used by THP and several other Ontario hospitals.</p></div><aside class="side"><div class="panel"><h2>Where</h2><div>Trillium Health Partners and hospitals across Ontario</div></div><div class="panel"><h2>Built with</h2><ul class="chips"><li>Microsoft Azure App Service</li><li>.NET Core 8 MVC</li></ul></div></aside></div>
+<nav class="pager" aria-label="More projects"><a href="erems.html"><small>Previous</small><b>eREMS</b></a><a class="next" href="thp-covid-projects.html"><small>Next</small><b>THP COVID Projects</b></a></nav>
+</div>
+</main>
+<footer><div class="wrap">
+  <span>&copy; Husain Fazal, <span id="yr">2026</span></span>
+  <span><a href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a> &middot; <a href="../assets/resume/HusainFazalResume.pdf">Resume (PDF)</a></span>
+</div></footer>
+<script>
+{
+const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
+document.querySelectorAll('.art img').forEach(function(i){function gone(){i.remove();}if(i.complete&&!i.naturalWidth)gone();else i.addEventListener('error',gone);});
+document.querySelectorAll('.media video, .media img').forEach(function(m){
+  m.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();},true);
+  if(m.tagName==='VIDEO'){var s=m.querySelector('source');if(s)s.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();});}
+});
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  var f=b.dataset.f;
+  document.querySelectorAll('.era').forEach(function(s){s.hidden=!(f==='all'||s.dataset.era===f);});
+});});
+}
+</script>
+</body>
+</html>

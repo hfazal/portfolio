@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinical Informatics Teamzone: Husain Fazal</title>
+<meta name="description" content="A tracker and dashboard for the Clinical Informatics team&#x27;s projects and workload.">
+<meta property="og:title" content="Clinical Informatics Teamzone: Husain Fazal">
+<meta property="og:description" content="A tracker and dashboard for the Clinical Informatics team&#x27;s projects and workload.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">HF</span>Husain Fazal</a>
+  <nav aria-label="Main"><ul class="nav">
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../index.html#experience">Experience</a></li>
+    <li><a href="../assets/resume/HusainFazalResume.pdf">Resume</a></li>
+    <li><a class="cta" href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" data-era="thp">
+<section class="p-hero" data-era="thp">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work">&larr; All work</a>
+    <h1>Clinical Informatics Teamzone</h1>
+    <ul class="p-meta"><li>Trillium Health Partners</li></ul>
+    <p class="p-sum">A tracker and dashboard for the Clinical Informatics team&#x27;s projects and workload.</p>
+  </div>
+</section>
+<div class="wrap">
+<figure class="media"><video controls muted playsinline preload="metadata" aria-label="Demo of Clinical Informatics Teamzone"><source src="../assets/images/projects/largeimage/18.mp4" type="video/mp4"></video></figure>
+<div class="p-body"><div class="prose"><p>The team follows projects and deliverables, sees how assignments are spread across members, and checks each person&#x27;s active tasks and hours.</p></div><aside class="side"><div class="panel"><h2>Where</h2><div>Clinical Informatics, Trillium Health Partners</div></div><div class="panel"><h2>Built with</h2><ul class="chips"><li>SharePoint</li><li>Chart.js</li><li>D3.js</li></ul></div></aside></div>
+<nav class="pager" aria-label="More projects"><a href="ontrack.html"><small>Previous</small><b>OnTrack</b></a><a class="next" href="diagnostic-imaging-requisitions.html"><small>Next</small><b>Diagnostic Imaging Requisitions</b></a></nav>
+</div>
+</main>
+<footer><div class="wrap">
+  <span>&copy; Husain Fazal, <span id="yr">2026</span></span>
+  <span><a href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a> &middot; <a href="../assets/resume/HusainFazalResume.pdf">Resume (PDF)</a></span>
+</div></footer>
+<script>
+{
+const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
+document.querySelectorAll('.art img').forEach(function(i){function gone(){i.remove();}if(i.complete&&!i.naturalWidth)gone();else i.addEventListener('error',gone);});
+document.querySelectorAll('.media video, .media img').forEach(function(m){
+  m.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();},true);
+  if(m.tagName==='VIDEO'){var s=m.querySelector('source');if(s)s.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();});}
+});
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  var f=b.dataset.f;
+  document.querySelectorAll('.era').forEach(function(s){s.hidden=!(f==='all'||s.dataset.era===f);});
+});});
+}
+</script>
+</body>
+</html>

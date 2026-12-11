@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S&amp;S App: Husain Fazal</title>
+<meta name="description" content="Calculates seniority and service for every THP employee and loads the results into Oracle HCM.">
+<meta property="og:title" content="S&amp;S App: Husain Fazal">
+<meta property="og:description" content="Calculates seniority and service for every THP employee and loads the results into Oracle HCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">HF</span>Husain Fazal</a>
+  <nav aria-label="Main"><ul class="nav">
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../index.html#experience">Experience</a></li>
+    <li><a href="../assets/resume/HusainFazalResume.pdf">Resume</a></li>
+    <li><a class="cta" href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" data-era="people">
+<section class="p-hero" data-era="people">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work">&larr; All work</a>
+    <h1>S&amp;S App</h1>
+    <ul class="p-meta"><li>People Systems</li><li>2025 to now</li><li>New</li></ul>
+    <p class="p-sum">Calculates seniority and service for every THP employee and loads the results into Oracle HCM.</p>
+  </div>
+</section>
+<div class="wrap">
+
+<div class="p-body"><div class="prose"><p>After THP moved to Oracle HCM Cloud and UKG Pro WFM in 2024, seniority and service needed a dependable source of truth. The S&amp;S App takes on that job. It reads worked hours from UKG Pro WFM each pay period, applies each collective agreement&#x27;s rules, and loads the results into every employee&#x27;s record in Oracle HCM, where sick time, benefits and other processes read them.</p><p>HR advisors can see how each person&#x27;s numbers were built, apply reviewed overrides, and export data for audits. Scheduled jobs pull new hours and load changes on their own, so the records stay current without manual uploads.</p></div><aside class="side"><div class="panel"><h2>Where</h2><div>Trillium Health Partners, People Systems</div></div><div class="panel"><h2>Results</h2><ul class="out"><li>In production since November 2025</li><li>Replaced most of the in-system seniority and service processes</li></ul></div><div class="panel"><h2>Built with</h2><ul class="chips"><li>.NET</li><li>ASP.NET Core MVC</li><li>Entity Framework Core</li><li>SQL Server</li><li>Oracle HCM REST, BIP and HDL</li><li>UKG Pro WFM API</li><li>Scheduled jobs</li></ul></div></aside></div>
+<nav class="pager" aria-label="More projects"><span></span><a class="next" href="crt-generation.html"><small>Next</small><b>CRT Generation</b></a></nav>
+</div>
+</main>
+<footer><div class="wrap">
+  <span>&copy; Husain Fazal, <span id="yr">2026</span></span>
+  <span><a href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a> &middot; <a href="../assets/resume/HusainFazalResume.pdf">Resume (PDF)</a></span>
+</div></footer>
+<script>
+{
+const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
+document.querySelectorAll('.art img').forEach(function(i){function gone(){i.remove();}if(i.complete&&!i.naturalWidth)gone();else i.addEventListener('error',gone);});
+document.querySelectorAll('.media video, .media img').forEach(function(m){
+  m.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();},true);
+  if(m.tagName==='VIDEO'){var s=m.querySelector('source');if(s)s.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();});}
+});
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  var f=b.dataset.f;
+  document.querySelectorAll('.era').forEach(function(s){s.hidden=!(f==='all'||s.dataset.era===f);});
+});});
+}
+</script>
+</body>
+</html>

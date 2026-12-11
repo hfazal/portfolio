@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found: Husain Fazal</title>
+<meta name="description" content="Page not found">
+<meta property="og:title" content="Page not found: Husain Fazal">
+<meta property="og:description" content="Page not found">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>{var m=location.search.match(/[?&]id=(\d+)/),map={"26": "erems", "23": "momentum", "24": "thp-covid-projects", "25": "fchi-public-site", "22": "thank-you-cards", "21": "sms-support", "20": "print-shop", "19": "ontrack", "18": "clinical-informatics-teamzone", "15": "diagnostic-imaging-requisitions", "14": "professional-staff-directory", "13": "central-agencies-sharepoint-operations", "12": "ppsot", "11": "signet", "10": "binderbrowser"};if(/project\.php/.test(location.pathname)&&m&&map[m[1]])location.replace("/projects/"+map[m[1]]+".html");}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="/index.html"><span class="mark" aria-hidden="true">HF</span>Husain Fazal</a>
+  <nav aria-label="Main"><ul class="nav">
+    <li><a href="/index.html#work">Work</a></li>
+    <li><a href="/index.html#experience">Experience</a></li>
+    <li><a href="/assets/resume/HusainFazalResume.pdf">Resume</a></li>
+    <li><a class="cta" href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a></li>
+  </ul></nav>
+</div></header>
+<main id="main">
+<div class="wrap"><section class="hero" style="grid-template-columns:1fr"><div><h1>That page moved.</h1><p class="lede">The site was rebuilt, so older links may not work. Everything is on the home page.</p><div class="btns"><a class="btn primary" href="/index.html">Go to the home page</a></div></div></section></div></main>
+<footer><div class="wrap">
+  <span>&copy; Husain Fazal, <span id="yr">2026</span></span>
+  <span><a href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a> &middot; <a href="/assets/resume/HusainFazalResume.pdf">Resume (PDF)</a></span>
+</div></footer>
+<script>
+{
+const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
+document.querySelectorAll('.art img').forEach(function(i){function gone(){i.remove();}if(i.complete&&!i.naturalWidth)gone();else i.addEventListener('error',gone);});
+document.querySelectorAll('.media video, .media img').forEach(function(m){
+  m.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();},true);
+  if(m.tagName==='VIDEO'){var s=m.querySelector('source');if(s)s.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();});}
+});
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  var f=b.dataset.f;
+  document.querySelectorAll('.era').forEach(function(s){s.hidden=!(f==='all'||s.dataset.era===f);});
+});});
+}
+</script>
+</body>
+</html>

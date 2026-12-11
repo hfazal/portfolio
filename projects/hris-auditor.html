@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HRIS Auditor: Husain Fazal</title>
+<meta name="description" content="A rules engine that checks every employee record in Oracle HCM for benefit, pension and payroll errors.">
+<meta property="og:title" content="HRIS Auditor: Husain Fazal">
+<meta property="og:description" content="A rules engine that checks every employee record in Oracle HCM for benefit, pension and payroll errors.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">HF</span>Husain Fazal</a>
+  <nav aria-label="Main"><ul class="nav">
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../index.html#experience">Experience</a></li>
+    <li><a href="../assets/resume/HusainFazalResume.pdf">Resume</a></li>
+    <li><a class="cta" href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" data-era="people">
+<section class="p-hero" data-era="people">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work">&larr; All work</a>
+    <h1>HRIS Auditor</h1>
+    <ul class="p-meta"><li>People Systems</li><li>2026</li><li>New</li></ul>
+    <p class="p-sum">A rules engine that checks every employee record in Oracle HCM for benefit, pension and payroll errors.</p>
+  </div>
+</section>
+<div class="wrap">
+
+<div class="p-body"><div class="prose"><p>With about 14,000 employees in Oracle HCM, a small setup mistake in benefits, pension or deductions can go unnoticed for months. The HRIS Auditor runs a library of rules across every employee record and flags anything that doesn&#x27;t line up, so the People Systems team can fix it before it reaches someone&#x27;s pay.</p><p>Rules cover health and dental eligibility, pension enrolment, missing premium and pension deductions, service and seniority, and missing or duplicate SINs. Deduction checks read each employee&#x27;s payslips through Oracle&#x27;s REST API, so they match what staff actually see. Every finding lands in a filterable grid with counts by rule, and a rule that doesn&#x27;t apply to someone is marked as not applicable instead of passed.</p></div><aside class="side"><div class="panel"><h2>Where</h2><div>Trillium Health Partners, People Systems</div></div><div class="panel"><h2>Results</h2><ul class="out"><li>Audits about 14,000 employee records</li><li>Launched for the People Systems team in 2026</li></ul></div><div class="panel"><h2>Built with</h2><ul class="chips"><li>.NET 10</li><li>ASP.NET Core MVC</li><li>SQL Server</li><li>Oracle HCM REST and BIP</li><li>DataTables</li><li>Serilog</li></ul></div></aside></div>
+<nav class="pager" aria-label="More projects"><a href="attendance-support-program.html"><small>Previous</small><b>Attendance Support Program</b></a><a class="next" href="erems.html"><small>Next</small><b>eREMS</b></a></nav>
+</div>
+</main>
+<footer><div class="wrap">
+  <span>&copy; Husain Fazal, <span id="yr">2026</span></span>
+  <span><a href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a> &middot; <a href="../assets/resume/HusainFazalResume.pdf">Resume (PDF)</a></span>
+</div></footer>
+<script>
+{
+const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
+document.querySelectorAll('.art img').forEach(function(i){function gone(){i.remove();}if(i.complete&&!i.naturalWidth)gone();else i.addEventListener('error',gone);});
+document.querySelectorAll('.media video, .media img').forEach(function(m){
+  m.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();},true);
+  if(m.tagName==='VIDEO'){var s=m.querySelector('source');if(s)s.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();});}
+});
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  var f=b.dataset.f;
+  document.querySelectorAll('.era').forEach(function(s){s.hidden=!(f==='all'||s.dataset.era===f);});
+});});
+}
+</script>
+</body>
+</html>

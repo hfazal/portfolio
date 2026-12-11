@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family and Child Health Initiative Public Site: Husain Fazal</title>
+<meta name="description" content="The public website for a group of researchers and clinicians focused on families in Peel Region.">
+<meta property="og:title" content="Family and Child Health Initiative Public Site: Husain Fazal">
+<meta property="og:description" content="The public website for a group of researchers and clinicians focused on families in Peel Region.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">HF</span>Husain Fazal</a>
+  <nav aria-label="Main"><ul class="nav">
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../index.html#experience">Experience</a></li>
+    <li><a href="../assets/resume/HusainFazalResume.pdf">Resume</a></li>
+    <li><a class="cta" href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" data-era="thp">
+<section class="p-hero" data-era="thp">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work">&larr; All work</a>
+    <h1>Family and Child Health Initiative Public Site</h1>
+    <ul class="p-meta"><li>Trillium Health Partners</li></ul>
+    <p class="p-sum">The public website for a group of researchers and clinicians focused on families in Peel Region.</p>
+  </div>
+</section>
+<div class="wrap">
+<figure class="media"><img src="../assets/images/projects/largeimage/25.png" alt="Screenshot of Family and Child Health Initiative Public Site" loading="lazy"></figure>
+<div class="p-body"><div class="prose"><p>The Family and Child Health Initiative works to improve the health and well-being of children, youth and families in Peel Region, Ontario. The site was designed and published in WordPress, with custom changes to its theme and plug-ins.</p></div><aside class="side"><div class="panel"><h2>Where</h2><div>Family and Child Health Initiative</div></div><div class="panel"><h2>Built with</h2><ul class="chips"><li>WordPress</li><li>Custom plug-in changes</li></ul></div><div class="panel"><h2>Visit</h2><a class="visit" href="https://familyandchildhealth.ca/">familyandchildhealth.ca</a></div></aside></div>
+<nav class="pager" aria-label="More projects"><a href="thp-covid-projects.html"><small>Previous</small><b>THP COVID Projects</b></a><a class="next" href="thank-you-cards.html"><small>Next</small><b>THP Thank You Cards</b></a></nav>
+</div>
+</main>
+<footer><div class="wrap">
+  <span>&copy; Husain Fazal, <span id="yr">2026</span></span>
+  <span><a href="https://www.linkedin.com/in/husain-fazal">LinkedIn</a> &middot; <a href="../assets/resume/HusainFazalResume.pdf">Resume (PDF)</a></span>
+</div></footer>
+<script>
+{
+const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
+document.querySelectorAll('.art img').forEach(function(i){function gone(){i.remove();}if(i.complete&&!i.naturalWidth)gone();else i.addEventListener('error',gone);});
+document.querySelectorAll('.media video, .media img').forEach(function(m){
+  m.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();},true);
+  if(m.tagName==='VIDEO'){var s=m.querySelector('source');if(s)s.addEventListener('error',function(){var f=m.closest('.media');if(f)f.remove();});}
+});
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  var f=b.dataset.f;
+  document.querySelectorAll('.era').forEach(function(s){s.hidden=!(f==='all'||s.dataset.era===f);});
+});});
+}
+</script>
+</body>
+</html>
